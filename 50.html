@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>я так сильно тебя люблю!!</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .photo {
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            margin: 25px auto;
+            border-radius: 30px;
+            box-shadow: 0 8px 30px rgba(51, 1, 21, 0.2);
+            transition: 0.3s;
+            object-fit: cover;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(145deg, #ffdde1 0%, #f8c9d6 50%, #fbb8c0 100%);
+            font-family: 'Montserrat', 'Arial', sans-serif;
+            font-weight: 600;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+
+            background: linear-gradient(145deg, #fff5f7 0%, #ffe8ee 90%, #ffdde4 100%);
+
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            border-radius: 60px;
+            box-shadow: 0 20px 60px rgba(51, 1, 21, 0.6);
+            border: 4px solid rgba(179, 90, 117, 1.0);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #7a2e4a;
+            font-weight: 900;
+            letter-spacing: 0.05em;
+            line-height: 1.2;
+            word-break: break-word;
+        }
+
+        .decor {
+            margin-top: 15px;
+            font-size: 1rem;
+            color: #b35a75;
+            opacity: 0.6;
+            letter-spacing: 8px;
+        }
+
+        .main {
+            margin-top: 15px;
+            font-size: 1rem;
+            color: #b35a75;
+            opacity: 0.9;
+            letter-spacing: 0.5px;
+            line-height: 1.8;
+            font-weight: 600;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 25px 0;
+        }
+
+        .timer-item {
+            background: rgba(255, 255, 255, 0.3);
+
+            border: 3px solid rgba(179, 90, 117, 1.0);
+
+            border-radius: 30px;
+            padding: 12px 20px;
+            min-width: 70px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .timer-item:hover {
+            transform: scale(1.05);
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        .timer-number {
+            font-size: 1.8rem;
+            display: block;
+            color: #7a2e4a;
+            text-shadow: 0 0 20px rgba(200, 170, 100, 0.2);
+            line-height: 1;
+            font-weight: 900;
+        }
+
+        .timer-label {
+            display: block;
+            font-size: 0.55rem;
+            color: #7a2e4a;
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .text-content {
+            color: #b8a898;
+            margin-top: 20px;
+        }
+
+        .text-content strong {
+            font-weight: 600;
+            color: #d4c5a0;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: flex-start;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-family: 'Montserrat', 'Arial', sans-serif;
+            font-weight: 900;
+            font-size: 1rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+            cursor: pointer;
+            border: 3px solid rgba(179, 90, 117, 1.0);
+            background: rgba(255, 255, 255, 0.2);
+            color: #7a2e4a;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 15px rgba(179, 90, 117, 0.2);
+        }
+         .btn-pink {
+            background: linear-gradient(145deg, #fff5f7 0%, #ffe8ee 90%, #ffdde4 100%);
+            color: #7a2e4a;
+        }
+
+
+
+      @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+                border-radius: 40px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+                margin-top: 10px;
+            }
+
+            .main {
+                font-size: 0.7rem;
+                line-height: 1.6;
+                font-weight: 600;
+                margin-top: 10px;
+            }
+
+            .timer {
+                gap: 10px;
+                margin: 20px 0;
+            }
+            .photo {
+                max-width: 100%;
+                border-radius: 25px;
+                border-width: 3px;
+                margin: 20px auto;
+            }
+            .timer-item {
+                padding: 10px 14px;
+                min-width: 60px;
+                border-width: 3px;
+                border-radius: 20px;
+            }
+
+            .timer-number {
+                font-size: 1.4rem;
+            }
+
+            .timer-label {
+                font-size: 0.45rem;
+                letter-spacing: 1px;
+                margin-top: 3px;
+            }
+
+            .decor {
+                font-size: 0.8rem;
+                letter-spacing: 6px;
+                margin-top: 10px;
+            }
+
+            .buttons {
+                gap: 12px;
+                margin-top: 25px;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                padding: 14px 30px;
+                font-size: 0.85rem;
+                width: 70%;
+                max-width: 280px;
+                text-align: center;
+            }
+        }
+
+
+        @media (max-width: 400px) {
+            .timer-item {
+                padding: 8px 10px;
+                min-width: 50px;
+            }
+
+            .photo {
+                border-radius: 20px;
+                border-width: 3px;
+            }
+
+            .timer-number {
+                font-size: 1.1rem;
+            }
+
+            .timer-label {
+                font-size: 0.4rem;
+            }
+
+            .timer {
+                gap: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="buttons">
+            <a href="index.html" target="_blank" class="btn btn-pink" >
+                вернуться
+            </a>
+        </div>
+        <h1>50 вещей, с которыми у меня ассоциируешься только ты</h1>
+        <img class="photo" src="2.jpg">
+        <div class="decor">✦ ✦ ✦</div>
+        <p class="main">1. вкусный чай<br>2. бутербродики с плавленным сыром<br>3. дом<br>4. резидент ивил<br>5. татуировка бабочки<br>6. цифорвая камера<br>7. юри в принципе<br>8. солнечные очки<br>9. любые цветы, в особенности лилии и орхидеи<br>10. музыка<br>11. кружева и бантики<br>12. эклипс<br>13. справедливость<br>14. забота и тепло<br>15. зайка!!!<br>17. большие сережки<br>18. тушь кабаре<br>19. теплая летняя спокойная ночь<br>20. запах цветов и ванили<br>21. клейро<br>22. та самая качелька на набережной где мы впервые взялись за руки<br>23. тёплые цвета<br>24. писательство<br>25. оленята<br>26. поцелуи в шею (и в принципе любые поцелуи но в шею ощущется прям как твоешнее) <br>27. вишня<br>28. айя оосава<br>29. принцессы все ты<br>30. гранат<br>31. драг рейс<br>32. соленая еда<br>33. рамен наруто даттебаё<br>34. медиа литераси и просто литераси как говорится<br>35. кай ангел<br>36. ангелочки<br>37. южная готика<br>38. природа летом<br>39. морюшко..<br>40. вот когда лежишь в лесу на пледике смотришь на облака а вокруг поют птички и слышно как течет речка<br>41. полька дот<br>42. синаморолл, почако, пушин и кероппи<br>43. кислые мармеладки<br>44. кола ванилька и чипсы лейс с крабом<br>45. длинные красные ногти<br>46. балзам для губ люквизаж<br>47. красивые ночнушки<br>48. блоуауты<br>49. клерджилл!!<br>50. полоска на попе у джинс<br> и, конечно, любовь</p>
+
+    </div>
+
+</body>
+</html>

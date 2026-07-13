@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>я так сильно тебя люблю!!</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .photo {
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            margin: 25px auto;
+            border-radius: 30px;
+            box-shadow: 0 8px 30px rgba(51, 1, 21, 0.2);
+            transition: 0.3s;
+            object-fit: cover;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(145deg, #ffdde1 0%, #f8c9d6 50%, #fbb8c0 100%);
+            font-family: 'Montserrat', 'Arial', sans-serif;
+            font-weight: 600;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+
+            background: linear-gradient(145deg, #fff5f7 0%, #ffe8ee 90%, #ffdde4 100%);
+
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            border-radius: 60px;
+            box-shadow: 0 20px 60px rgba(51, 1, 21, 0.6);
+            border: 4px solid rgba(179, 90, 117, 1.0);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #7a2e4a;
+            font-weight: 900;
+            letter-spacing: 0.05em;
+            line-height: 1.2;
+            word-break: break-word;
+        }
+
+        .decor {
+            margin-top: 15px;
+            font-size: 1rem;
+            color: #b35a75;
+            opacity: 0.6;
+            letter-spacing: 8px;
+        }
+
+        .main {
+            margin-top: 15px;
+            font-size: 1rem;
+            color: #b35a75;
+            opacity: 0.9;
+            letter-spacing: 0.5px;
+            line-height: 1.8;
+            font-weight: 600;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 25px 0;
+        }
+
+        .timer-item {
+            background: rgba(255, 255, 255, 0.3);
+
+            border: 3px solid rgba(179, 90, 117, 1.0);
+
+            border-radius: 30px;
+            padding: 12px 20px;
+            min-width: 70px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .timer-item:hover {
+            transform: scale(1.05);
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        .timer-number {
+            font-size: 1.8rem;
+            display: block;
+            color: #7a2e4a;
+            text-shadow: 0 0 20px rgba(200, 170, 100, 0.2);
+            line-height: 1;
+            font-weight: 900;
+        }
+
+        .timer-label {
+            display: block;
+            font-size: 0.55rem;
+            color: #7a2e4a;
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .text-content {
+            color: #b8a898;
+            margin-top: 20px;
+        }
+
+        .text-content strong {
+            font-weight: 600;
+            color: #d4c5a0;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-family: 'Montserrat', 'Arial', sans-serif;
+            font-weight: 900;
+            font-size: 1rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+            cursor: pointer;
+            border: 3px solid rgba(179, 90, 117, 1.0);
+            background: rgba(255, 255, 255, 0.2);
+            color: #7a2e4a;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 15px rgba(179, 90, 117, 0.2);
+        }
+         .btn-pink {
+            background: linear-gradient(145deg, #fff5f7 0%, #ffe8ee 90%, #ffdde4 100%);
+            color: #7a2e4a;
+        }
+
+
+
+      @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+                border-radius: 40px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .main {
+                font-size: 0.7rem;
+                line-height: 1.6;
+                font-weight: 600;
+                margin-top: 10px;
+            }
+
+            .timer {
+                gap: 10px;
+                margin: 20px 0;
+            }
+            .photo {
+                max-width: 100%;
+                border-radius: 25px;
+                border-width: 3px;
+                margin: 20px auto;
+            }
+            .timer-item {
+                padding: 10px 14px;
+                min-width: 60px;
+                border-width: 3px;
+                border-radius: 20px;
+            }
+
+            .timer-number {
+                font-size: 1.4rem;
+            }
+
+            .timer-label {
+                font-size: 0.45rem;
+                letter-spacing: 1px;
+                margin-top: 3px;
+            }
+
+            .decor {
+                font-size: 0.8rem;
+                letter-spacing: 6px;
+                margin-top: 10px;
+            }
+
+            .buttons {
+                gap: 12px;
+                margin-top: 25px;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                padding: 14px 30px;
+                font-size: 0.85rem;
+                width: 70%;
+                max-width: 280px;
+                text-align: center;
+            }
+        }
+
+
+        @media (max-width: 400px) {
+            .timer-item {
+                padding: 8px 10px;
+                min-width: 50px;
+            }
+
+            .photo {
+                border-radius: 20px;
+                border-width: 3px;
+            }
+
+            .timer-number {
+                font-size: 1.1rem;
+            }
+
+            .timer-label {
+                font-size: 0.4rem;
+            }
+
+            .timer {
+                gap: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>дорогая настюша,</h1>
+        <div class="decor">✦ ✦ ✦</div>
+
+        <div class="timer">
+            <div class="timer-item">
+                <span class="timer-number" id="days">0</span>
+                <span class="timer-label">Дней</span>
+            </div>
+            <div class="timer-item">
+                <span class="timer-number" id="hours">0</span>
+                <span class="timer-label">Часов</span>
+            </div>
+            <div class="timer-item">
+                <span class="timer-number" id="minutes">0</span>
+                <span class="timer-label">Минут</span>
+            </div>
+            <div class="timer-item">
+                <span class="timer-number" id="seconds">0</span>
+                <span class="timer-label">Секунд</span>
+            </div>
+        </div>
+
+        <p class="main">
+            спасибо большое, что появилась в моей маленькой глупенькой жизни практически ровно год назад... ты стала лучом света во всех моих загонах печальках переживуньках, правда я никогда не мог представить что именно в этот день обрету такое огромное счастье!! каждое утро я до ушей улыбаюсь, когда только открываю глаза и понимаю, что ты правда моя девушка и я могу тебя любить, холить, лелеять, красавицей и умницей называть.
+            я очень очень очень! сильно благодарен тебе за все, что ты для меня делаешь милая.
+            ты у меня правда такая замечательная (возражения не принимаются.), я не представляю как <b>ты</b> на меня посмотреть могла вообще... я так сильно благодарен тебе что ты выбрала меня. теперь моя главная цель в жизни сделать тебя самой счастливой девочкой на свете. ещё раз прости пожалуйста за задержку такую т-т, я так надеюсь что тебе понравится, любовь моя :3</p>
+        <img src="IMG_8099.JPG" class="photo">
+        <div class="buttons">
+            <a href="100.html" target="_blank" class="btn btn-pink">
+                1.
+            </a>
+
+            <a href="50.html" target="_blank" class="btn btn-pink">
+                2.
+            </a>
+            <a href="n.html" target="_blank" class="btn btn-pink">
+                3.
+            </a>
+        </div>
+    </div>
+
+    <script>
+        const startDate = new Date(2025, 6, 14, 22, 57);
+
+        function updateTimer() {
+            const now = new Date();
+            const diff = now - startDate;
+
+            if (diff < 0) {
+                document.getElementById('days').textContent = '0';
+                document.getElementById('hours').textContent = '0';
+                document.getElementById('minutes').textContent = '0';
+                document.getElementById('seconds').textContent = '0';
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        }
+        updateTimer();
+        setInterval(updateTimer, 1000);
+    </script>
+
+</body>
+</html>
